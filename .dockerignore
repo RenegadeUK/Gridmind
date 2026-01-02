@@ -1,0 +1,50 @@
+# Git
+.git/
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# Runtime data
+/config/
+
+# Testing
+tests/
+
+# Documentation
+*.md
+docs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Frontend
+/ui/node_modules/
+/ui/dist/
+
+# CI/CD
+.github/
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# Misc
+.env
+.env.local
+*.log
